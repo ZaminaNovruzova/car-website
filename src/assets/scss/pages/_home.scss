@@ -1,0 +1,23 @@
+.home {
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+//   color: white;
+  .container {
+    height: inherit;
+    .row {
+      height: inherit;
+      flex-direction: column;
+      align-items: center;
+      .carBox {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        align-items: center;
+        .productCard{
+            width: calc(30% - 16px);
+        }
+      }
+    }
+  }
+}
